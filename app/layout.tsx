@@ -56,7 +56,7 @@ export const metadata: Metadata = {
     title: 'Tantro — Engineering intelligence into the physical world',
     description: site.description,
   },
-  icons: { icon: '/tantro-mark.png', apple: '/tantro-logo.png' },
+  icons: { icon: '/tantro-mark-v2.png', apple: '/tantro-logo-v2.png' },
 };
 
 export const viewport: Viewport = {
