@@ -13,7 +13,7 @@ export function Wordmark({ className = '' }: { className?: string }) {
     <span className={`inline-flex items-center gap-2.5 ${className}`}>
       {/* Official Tantro logomark (transparent derivative of public/tantro-logo.png) */}
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src="/tantro-mark.png" alt="" width={26} height={26} className="h-[26px] w-[26px]" />
+      <img src="/tantro-mark-v2.png" alt="" width={26} height={26} className="h-[26px] w-[26px]" />
       <span className="font-display text-[1.02rem] font-[650] tracking-[0.32em] [font-variation-settings:'wdth'_118]">
         TANTRO
       </span>
